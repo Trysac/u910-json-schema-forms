@@ -15,12 +15,12 @@ npm install @trysac/json-schema-forms
 ## Usage
 
 ```typescript
-import { compileForm, renderHtml, validate } from \"@trysac/json-schema-forms\";
+import { compileForm, renderHtml, validate } from "@trysac/json-schema-forms";
 
-const schema = { type: \"object\", properties: { name: { type: \"string\", title: \"Name\", minLength: 1 } }, required: [\"name\"] };
+const schema = { type: "object", properties: { name: { type: "string", title: "Name", minLength: 1 } }, required: ["name"] };
 const form = compileForm(schema);
-const errors = validate(form, { name: \"\" });
-const html = renderHtml(form, { value: { name: \"\" }, errors });
+const errors = validate(form, { name: "" });
+const html = renderHtml(form, { value: { name: "" }, errors });
 ```
 
 ## Public API
