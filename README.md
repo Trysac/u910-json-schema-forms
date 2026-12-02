@@ -9,7 +9,10 @@ Teams describe data with JSON Schema and then hand-build forms that drift from i
 ## Installation
 
 ```bash
-npm install @trysac/json-schema-forms
+git clone https://github.com/Trysac/u910-json-schema-forms.git
+cd u910-json-schema-forms
+npm install
+npm run build
 ```
 
 ## Usage
